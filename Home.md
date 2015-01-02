@@ -2,4 +2,4 @@ No idea what I'm doing here. Started this account 3 years ago and never really g
 
 One of the main courses examines the Text Encoding Initiative, TEI which is a system of web protocols for the marking up of non digital materials so that they can be machine read. I've taken some preliminary HTML courses but TEI also works with the more modern formating of the XML language. 
 
-So I am keen to work out a few things on GitHub, particularly this federated wiki concept. I'm not a programmer or a coder so I anticipate some challenges and lots of confusion, but that is okay, most things seem to work like that. 
+So I am keen to work out a few things on GitHub, particularly this [Federated  wiki](http://directory.fedwikihappening.net/view/welcome-visitors/view/smallest-federated-wiki/view/federated-wiki). I'm not a programmer or a coder so I anticipate some challenges and lots of confusion, but that is okay, most things seem to work like that. 
